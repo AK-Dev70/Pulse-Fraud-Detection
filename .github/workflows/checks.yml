@@ -28,7 +28,8 @@ jobs:
       - if: always()
         run: docker compose down
   streaming:
-    if: github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+    timeout-minutes: 10
     needs: verify
     runs-on: ubuntu-latest
     steps:
@@ -36,5 +37,7 @@ jobs:
       - run: docker compose up --build --wait -d web
       - run: docker compose --profile stream up -d --wait broker worker
       - run: docker compose --profile stream exec -T worker python kafka_smoke.py
+      - if: failure()
+        run: docker compose --profile stream logs --tail 80 broker worker
       - if: always()
         run: docker compose --profile stream down

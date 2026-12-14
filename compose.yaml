@@ -24,11 +24,24 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: "1"
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: "1"
       KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: "0"
-      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
     healthcheck:
-      test: ["CMD-SHELL","/opt/kafka/bin/kafka-topics.sh --bootstrap-server broker:9092 --list"]
+      # Provision the demo topics before Compose starts the worker or the producer.
+      test:
+        - CMD-SHELL
+        - |
+          set -e
+          topics=/opt/kafka/bin/kafka-topics.sh
+          if [ ! -f /tmp/pulse-topics-ready ]; then
+            for topic in pulse.transactions pulse.decisions pulse.invalid; do
+              "$$topics" --bootstrap-server broker:9092 --create --if-not-exists --topic "$$topic" --partitions 1 --replication-factor 1
+            done
+            touch /tmp/pulse-topics-ready
+          fi
+          "$$topics" --bootstrap-server broker:9092 --list
       interval: 10s
-      timeout: 8s
+      start_period: 20s
+      timeout: 45s
       retries: 12
   worker:
     profiles: ["stream"]
