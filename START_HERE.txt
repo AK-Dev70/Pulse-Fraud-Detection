@@ -1,0 +1,58 @@
+PULSE   /   REAL-TIME FRAUD DETECTION
+Quick start for 64-bit Windows and Python 3.12
+
+1. Extract the ZIP first. A short writable path like C:\Projects\Pulse is ideal.
+2. For an instant tour, open docs\index.html in Chrome or Edge. This version
+   replays recorded synthetic scores entirely in your browser. No installation
+   is needed. Refresh to reset the preview.
+3. For the live model, double-click Start Pulse.cmd in the project folder.
+   Allow internet access on first setup for roughly 55 MB of Python packages.
+   The launcher creates .venv and opens http://127.0.0.1:8766
+   If the browser does not open, enter that address after startup completes.
+4. Keep the terminal open while using Pulse. Stop with Ctrl+C. Use the
+   same launcher next time. There is no login, API key or training step.
+
+FIVE-MINUTE TOUR
+
+* Monitor > Start stream generates local synthetic transactions.
+  Pause the stream, then choose Inject high risk. The same stress sample
+  is used every time so the result is predictable.
+* Read Event details. Orange contributions increase the model score
+  and green ones lower it. V1 to V28 are anonymous numeric components.
+* Choose Confirm flag or Dismiss. Open Review queue and filter by state.
+  Click CSV to download the filtered recent transactions. Decisions in
+  the live app are saved on disk. They are not verified fraud labels.
+* Monitor > Score event is available in the live app. Select Routine sample
+  or High-risk sample. Edit the amount, then click Score and save.
+  A new event needs a new ID. Never enter a real card number or PIN.
+* Model lab uses historical labeled transactions. Move the threshold slider
+  to see how many false alerts and missed cases change. Restore deployed
+  cutoff resets the experiment. This slider does not change live scores.
+* Data drift shows how feature distributions shifted. In the live app,
+  Local events compares the latest model's events with training data.
+
+WHAT TO EXPECT
+
+The stream deliberately includes more suspicious examples than the historical
+dataset. Use the Model lab numbers when discussing model performance. The app
+does not connect to a bank or block payments. Use synthetic inputs only.
+
+TROUBLESHOOTING
+
+* Missing Python? Install 64-bit Python 3.12 with pip and the Python launcher
+  from https://www.python.org/downloads/windows/
+* To start manually, open PowerShell in this folder and run
+      py -3.12 launch.py
+* If the port is occupied, stop the older process or use
+      $env:PULSE_PORT="8767"
+      py -3.12 launch.py
+  Then open http://127.0.0.1:8767
+* If installation stopped during a download, check the internet connection
+  and retry. If you moved the project after setup, close Pulse, rename
+  .venv to .venv-old and start again.
+* To start with an empty journal, close the app and rename runs\local to a
+  backup folder. Start again for a fresh demo. Your original log stays in
+  the renamed folder. Set PULSE_DEMO to 0 before starting to skip seeding.
+* For Docker, Kafka, model training and test commands see docs\RUNBOOK.md.
+  The GitHub-ready copy has no raw training CSV, private database, secrets
+  or virtual environment. Both copies include the trained model.

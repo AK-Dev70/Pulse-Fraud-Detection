@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!pulse/
+!pulse/**
+!artifacts/
+!artifacts/**
+**/__pycache__/
+**/*.pyc
+!tests/
+tests/*
+!tests/kafka_smoke.py

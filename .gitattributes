@@ -1,0 +1,4 @@
+* text=auto
+*.cmd text eol=crlf
+artifacts/booster.txt -text
+*.png binary

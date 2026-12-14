@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.18.1
+lightgbm==4.6.0
+fastapi==0.121.3
+pydantic==2.14.4
+uvicorn==0.38.0
+kafka-python==2.2.15

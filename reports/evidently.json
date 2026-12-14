@@ -1,0 +1,371 @@
+{
+  "metrics": [
+    {
+      "id": "0615bcaa4fd7ba35e1b395a02ae4b021",
+      "metric_name": "DriftedColumnsCount(drift_share=0.5,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:DriftedColumnsCount",
+        "drift_share": 0.5,
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": {
+        "count": 7.0,
+        "share": 0.21875
+      }
+    },
+    {
+      "id": "8ee5394de46a33f476f44038221a764d",
+      "metric_name": "ValueDrift(column=V1,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V1",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.02472804403608108
+    },
+    {
+      "id": "22e8140287be8e893c1d617b6aa3a028",
+      "metric_name": "ValueDrift(column=V2,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V2",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.003959980195691685
+    },
+    {
+      "id": "96ae2b86f44450c7d189223dd74cc02a",
+      "metric_name": "ValueDrift(column=V3,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V3",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.8415906663973094
+    },
+    {
+      "id": "dd3ed6d24486f383e4fbe1476834bd2d",
+      "metric_name": "ValueDrift(column=V4,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V4",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.15372724010743058
+    },
+    {
+      "id": "a6be775dba8ffea4afceb31e286f3abf",
+      "metric_name": "ValueDrift(column=V5,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V5",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.0030370882298380356
+    },
+    {
+      "id": "4091e69ef15fcb48f6d780c343f489e3",
+      "metric_name": "ValueDrift(column=V6,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V6",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.030742000816807984
+    },
+    {
+      "id": "ff89f5175ee30921f293815c3e9cc131",
+      "metric_name": "ValueDrift(column=V7,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V7",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.014509364178173069
+    },
+    {
+      "id": "d6f8fca8bdf7b056287f02da6f18a04e",
+      "metric_name": "ValueDrift(column=V8,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V8",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.004248541080620414
+    },
+    {
+      "id": "ba4b0a09d40f60cf65cfe4ebb7236f7d",
+      "metric_name": "ValueDrift(column=V9,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V9",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.04934652588284024
+    },
+    {
+      "id": "3ef8064210c8f8c5d664c787cb2ae0fa",
+      "metric_name": "ValueDrift(column=V10,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V10",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.029790649095882367
+    },
+    {
+      "id": "3798e1774e24d1aaf8ecabcb4166fa1c",
+      "metric_name": "ValueDrift(column=V11,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V11",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.3953390345929848
+    },
+    {
+      "id": "9f508ffa02dde0352a800e65dd18da2b",
+      "metric_name": "ValueDrift(column=V12,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V12",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.31523624224748575
+    },
+    {
+      "id": "acb24e4a961519b3536023221f7e0592",
+      "metric_name": "ValueDrift(column=V13,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V13",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.14028526617024042
+    },
+    {
+      "id": "906f454dada04247c1b101d170accff3",
+      "metric_name": "ValueDrift(column=V14,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V14",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.1106173637610156
+    },
+    {
+      "id": "e4fd47e591c47dbde786a0100ed5a4e2",
+      "metric_name": "ValueDrift(column=V15,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V15",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.24749680864551596
+    },
+    {
+      "id": "875681bb0919de5129f7accfce14c58a",
+      "metric_name": "ValueDrift(column=V16,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V16",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.013366378115262024
+    },
+    {
+      "id": "eb25facd2fbfc2167fe22bdfe6510d07",
+      "metric_name": "ValueDrift(column=V17,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V17",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.025205102824617142
+    },
+    {
+      "id": "edca3d8d2e6a7493ccadf96e9803db70",
+      "metric_name": "ValueDrift(column=V18,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V18",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.040338290938872416
+    },
+    {
+      "id": "fc03fc29c475e85a818e333a23688a14",
+      "metric_name": "ValueDrift(column=V19,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V19",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.03655533166039886
+    },
+    {
+      "id": "938a424fa110a125581182039d2e56be",
+      "metric_name": "ValueDrift(column=V20,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V20",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.06343489562601755
+    },
+    {
+      "id": "a576a4f5c9fba49df56e11891cc8834d",
+      "metric_name": "ValueDrift(column=V21,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V21",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.0017626661374870267
+    },
+    {
+      "id": "fb234f52253131cf413d7c9fb1763279",
+      "metric_name": "ValueDrift(column=V22,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V22",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.1420725674577097
+    },
+    {
+      "id": "7fa7c274313790dc081c6211d9eff171",
+      "metric_name": "ValueDrift(column=V23,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V23",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.002213931833858398
+    },
+    {
+      "id": "304d800f6000c82a6b67a7909ce99ffb",
+      "metric_name": "ValueDrift(column=V24,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V24",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.033427791408776525
+    },
+    {
+      "id": "aea977fe8ec237727f07a47c69113d45",
+      "metric_name": "ValueDrift(column=V25,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V25",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.3292438356621038
+    },
+    {
+      "id": "8868161ef9521e6f2399ea0dd3d9e8de",
+      "metric_name": "ValueDrift(column=V26,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V26",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.11170207369765035
+    },
+    {
+      "id": "3128857994503d6173539136965c25d2",
+      "metric_name": "ValueDrift(column=V27,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V27",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.0018031682554875599
+    },
+    {
+      "id": "7e32ab7496b0501bdbb03a0903daf9e4",
+      "metric_name": "ValueDrift(column=V28,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "V28",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.007301888734532815
+    },
+    {
+      "id": "7da544b373911383235e4d61207f763b",
+      "metric_name": "ValueDrift(column=log_amount,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "log_amount",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.00992904108712785
+    },
+    {
+      "id": "b48ab6382dab8596527403f0d159af71",
+      "metric_name": "ValueDrift(column=phase_sin,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "phase_sin",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 2.9301744685867863
+    },
+    {
+      "id": "c3910c8f6c5e4d4812b5dc52fcc8b90e",
+      "metric_name": "ValueDrift(column=phase_cos,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "phase_cos",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 3.132938010660069
+    },
+    {
+      "id": "5e231e5142fa37411887d1f5b78eee55",
+      "metric_name": "ValueDrift(column=zero_amount,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:ValueDrift",
+        "column": "zero_amount",
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": 0.0008535823835888067
+    }
+  ],
+  "tests": []
+}

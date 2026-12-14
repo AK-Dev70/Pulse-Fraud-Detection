@@ -1,0 +1,21 @@
+{
+  "version": "bffc29f046c5",
+  "rows_checked": 64,
+  "max_abs_error": 0.0,
+  "metrics": [
+    {
+      "id": "0615bcaa4fd7ba35e1b395a02ae4b021",
+      "metric_name": "DriftedColumnsCount(drift_share=0.5,method=psi,threshold=0.2)",
+      "config": {
+        "type": "evidently:metric_v2:DriftedColumnsCount",
+        "drift_share": 0.5,
+        "method": "psi",
+        "threshold": 0.2
+      },
+      "value": {
+        "count": 7.0,
+        "share": 0.21875
+      }
+    }
+  ]
+}

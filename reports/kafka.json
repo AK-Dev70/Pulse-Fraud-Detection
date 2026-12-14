@@ -1,0 +1,10 @@
+{
+  "environment": "Apache Kafka 3.9.1, single KRaft broker, Java 21, Linux",
+  "test": "Eight simulated events, one valid event delivered twice, one invalid message",
+  "inputs": 11,
+  "decisions": 10,
+  "invalid": 1,
+  "unique_database_rows": 9,
+  "verified": true,
+  "scope": "Local broker with explicit topic creation. Docker Compose was not used for this test."
+}
